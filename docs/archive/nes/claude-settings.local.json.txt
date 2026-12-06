@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(make strict *)",
+      "Bash(./build/strict/nes nes-test-roms/other/nestest.nes)",
+      "Bash(echo \"exit $?\")",
+      "Bash(make debug *)",
+      "Bash(./build/debug/nes /private/tmp/claude-501/-Users-andy--claude-spares-spare-JXu3kX/8e956450-c5dd-434e-90b0-843e1d173252/scratchpad/short.nes)",
+      "Bash(c++ -std=c++20 -fsyntax-only -x c++ src/cartridge.h)",
+      "Bash(echo \"exit=$?\")",
+      "WebFetch(domain:www.nesdev.org)"
+    ]
+  }
+}

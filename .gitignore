@@ -47,7 +47,6 @@ build-*/
 CMakeFiles/
 CMakeCache.txt
 cmake_install.cmake
-Makefile
 install_manifest.txt
 compile_commands.json
 
@@ -67,9 +66,16 @@ vcpkg_installed/
 Testing/
 .cache/
 
-
 .DS_Store
-
-nes-test-roms/
 .vscode/
-CLAUDE.md
+
+# ROMs, saves and boot ROMs (never committed; force-add permitted test ROMs)
+*.gb
+*.gbc
+*.sgb
+*.sav
+*.srm
+*.rtc
+*.state
+*boot*.bin
+roms/

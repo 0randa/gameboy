@@ -12,7 +12,7 @@ bool Cartridge::parse_header(const std::vector<uint8_t>& buffer) {
 
     // todo: make 16 a constant maybe
     if (limit < 16) {
-        std::cerr << "buffer size less than 16";
+        std::cerr << "buffer size less than 16" << '\n';
         return false;
     }
 
@@ -35,7 +35,7 @@ bool Cartridge::parse_header(const std::vector<uint8_t>& buffer) {
 
     for (size_t i = 0; i < 4; ++i) {
         if (buffer[i] != static_cast<uint8_t>(magic_header[i])) {
-            std::cerr << "invalid file format";
+            std::cerr << "invalid file format" << '\n';
             return false;
         }
     }

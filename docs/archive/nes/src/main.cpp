@@ -19,9 +19,17 @@ int main(int argc, char* argv[]) {
     }
 		
     // it's also common to use Auto type
-    const std::uintmax_t size = std::filesystem::file_size(path);
+    std::uintmax_t size;
+    try {
+        size = std::filesystem::file_size(path);
+    } catch (
+        std::filesystem::filesystem_error& e
+    ) {
+        std::cerr << e.what() << '\n';
+        return 1;
+    }
+    
     std::vector<uint8_t> buffer(size);
-
     // .data() is a method in a vector that gives read only access
 		
     // arguments: the destination, 
